@@ -1,0 +1,1 @@
+package cm.connect.technology.lotostudio.customers.config.i18n;
