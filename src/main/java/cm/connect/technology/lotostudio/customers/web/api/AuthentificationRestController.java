@@ -57,7 +57,8 @@ public class AuthentificationRestController {
 	@PostMapping("/authentification")
 	public AuthenticationDto  authentification(
 			@RequestBody LoginDto user,
-			@RequestHeader(name="Accept-Language", required=false) Locale locale) {
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale,
+			Locale locale) {
 
 		AuthenticationDto response = new AuthenticationDto();
 		List<String> messages = new ArrayList<String>();
@@ -97,7 +98,9 @@ public class AuthentificationRestController {
 	@PostMapping("/confirmation")
 	public ResponseDto<User> confirmUser(
 			@RequestBody String token,
-			@RequestHeader(name="Accept-Language", required=false) Locale locale) {
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale,
+			Locale locale
+	) {
 		ResponseDto<User> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
@@ -129,7 +132,9 @@ public class AuthentificationRestController {
 	@PostMapping("/reset-password")
 	public ResponseDto<LoginDto> resetPassword(
 			@RequestBody LoginDto loginDto,
-			@RequestHeader(name="Accept-Language", required=false) Locale locale) {
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+			Locale locale
+	) {
 		ResponseDto<LoginDto> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
@@ -185,22 +190,24 @@ public class AuthentificationRestController {
 	
 	/**
 	 * Activer le compte d'un utilisateur
-	 * @param pawwordDto
+	 * @param passwordDto
 	 * @param locale
 	 * @return ResponseDto<User>
 	 */
 	@PostMapping("/activate-account")
 	public ResponseDto<User> activateAccount(
-			@RequestBody ResetPawwordDto pawwordDto,
-			@RequestHeader(name="Accept-Language", required=false) Locale locale) {
+			@RequestBody ResetPawwordDto passwordDto,
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+			Locale locale
+	) {
 		ResponseDto<User> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
-			System.out.println(pawwordDto);
-			User user = userService.findUsername(jwtService.getUsername(pawwordDto.getToken()));
+			System.out.println(passwordDto);
+			User user = userService.findUsername(jwtService.getUsername(passwordDto.getToken()));
 			
-			validationPassword(pawwordDto.getPassword());
-			user.setPassword(pawwordDto.getPassword());
+			validationPassword(passwordDto.getPassword());
+			user.setPassword(passwordDto.getPassword());
 			
 			userService.activeAccount(user);
 			

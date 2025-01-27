@@ -57,7 +57,9 @@ public class AdministrateurRestController {
 	 */
 	@GetMapping("/{idUser}")
 	public ResponseDto<Administrateur> findAdministrateurById(@PathVariable("idUser") Long idUser,
-			@RequestHeader(name="Accept-Language", required=false) Locale locale){
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+		Locale locale
+	){
 		ResponseDto<Administrateur> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
@@ -80,7 +82,10 @@ public class AdministrateurRestController {
 	 * @return ResponseDto<List<Administrateur>>
 	 */
 	@GetMapping
-	public ResponseDto<List<Administrateur>> findAdministrateurs(@RequestHeader(name="Accept-Language", required=false) Locale locale){
+	public ResponseDto<List<Administrateur>> findAdministrateurs(
+			Locale locale
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+	){
 		ResponseDto<List<Administrateur>> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
@@ -104,7 +109,8 @@ public class AdministrateurRestController {
 	 */
 	@GetMapping("/token")
 	public ResponseDto<Administrateur> findByToken(
-			@RequestHeader(name="Accept-Language", required=false) Locale locale,
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale,
+			Locale locale,
 			@RequestHeader(name="Authorization", required=true) String token){
 		ResponseDto<Administrateur> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
@@ -136,7 +142,9 @@ public class AdministrateurRestController {
 	public ResponseDto<Administrateur> create(
 			@RequestBody Administrateur administrateur,
 			@PathVariable("idRole") Long idRole,
-			@RequestHeader(name="Accept-Language", required=false) Locale locale){
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+			Locale locale
+	){
 		ResponseDto<Administrateur> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {

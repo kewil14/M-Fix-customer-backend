@@ -62,7 +62,10 @@ public class UtilisateurRestController {
 	 * @return ResponseDto<User>
 	 */
 	@GetMapping("/username/{username}")
-	public ResponseDto<User> findUser(@PathVariable String username, @RequestHeader(name="Accept-Language", required=false) Locale locale){
+	public ResponseDto<User> findUser(@PathVariable String username,
+//									  @RequestHeader(name="Accept-Language", required=false) Locale locale
+									  Locale locale
+	){
 		ResponseDto<User> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
@@ -94,7 +97,9 @@ public class UtilisateurRestController {
 	@GetMapping("/{idUser}")
 	public ResponseDto<User> find(
 			@PathVariable("idUser") Long idUser,
-			@RequestHeader(name="Accept-Language", required=false) Locale locale){
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+			Locale locale
+	){
 		ResponseDto<User> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
@@ -120,7 +125,10 @@ public class UtilisateurRestController {
 	 * @return ResponseDto<List<User>>
 	 */
 	@GetMapping
-	public ResponseDto<List<User>> finds(@RequestHeader(name="Accept-Language", required=false) Locale locale){
+	public ResponseDto<List<User>> finds(
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+			Locale locale
+	){
 		ResponseDto<List<User>> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
@@ -151,7 +159,10 @@ public class UtilisateurRestController {
 	 * @return ResponseDto<List<User>>
 	 */
 	@GetMapping("/all")
-	public ResponseDto<List<User>> findUsers(@RequestHeader(name="Accept-Language", required=false) Locale locale){
+	public ResponseDto<List<User>> findUsers(
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+			Locale locale
+	){
 		ResponseDto<List<User>> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
@@ -177,7 +188,8 @@ public class UtilisateurRestController {
 	 */
 	@GetMapping("/token")
 	public ResponseDto<User> findByToken(
-			@RequestHeader(name="Accept-Language", required=false) Locale locale,
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale,
+			Locale locale,
 			@RequestHeader(name="Authorization", required=true) String token){
 		ResponseDto<User> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
@@ -207,7 +219,9 @@ public class UtilisateurRestController {
 	 */
 	@PutMapping("/password")
 	public ResponseDto<User> resetPasswordUser(@RequestBody User user,
-			@RequestHeader(name="Accept-Language", required=false) Locale locale){
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+			Locale locale
+	){
 		ResponseDto<User> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
@@ -240,7 +254,9 @@ public class UtilisateurRestController {
 	@PutMapping
 	public ResponseDto<User> updateUser(
 			@RequestBody User user,
-			@RequestHeader(name="Accept-Language", required=false) Locale locale){
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+			Locale locale
+	){
 		ResponseDto<User> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
@@ -267,7 +283,9 @@ public class UtilisateurRestController {
 	@PostMapping("/active-user")
 	public  ResponseDto<User> activeUser(
 			@RequestBody Long idUtilisateur,
-			@RequestHeader(name = "Accept-Language",required = false) Locale locale){
+//			@RequestHeader(name = "Accept-Language",required = false) Locale locale
+			Locale locale
+	){
 		ResponseDto<User> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<>();
 		try{
@@ -318,7 +336,9 @@ public class UtilisateurRestController {
 	 */
 	@PostMapping(path = "/image/{idUtilisateur}")
 	public ResponseDto<User> uploadPhoto(@RequestParam("file") MultipartFile file, @PathVariable("idUtilisateur") Long idUtilisateur,
-			@RequestHeader(name="Accept-Language", required=false) Locale locale){
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+			Locale locale
+	){
 		ResponseDto<User> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<>(); 
 		try {

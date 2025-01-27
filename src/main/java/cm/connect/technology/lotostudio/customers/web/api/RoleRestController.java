@@ -46,7 +46,9 @@ public class RoleRestController {
 	 */
 	@GetMapping("/item")
 	public ResponseDto<List<RoleItem>> findAllRoleItem(
-			@RequestHeader(name="Accept-Language", required=false) Locale locale) {
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+			Locale locale
+	) {
 		ResponseDto<List<RoleItem>> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
@@ -77,7 +79,9 @@ public class RoleRestController {
 	@GetMapping("/item/type/{type}")
 	public ResponseDto<List<RoleItem>> findAllRoleItemByType(
 			@PathVariable("type") String type,
-			@RequestHeader(name="Accept-Language", required=false) Locale locale) {
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+			Locale locale
+	) {
 		ResponseDto<List<RoleItem>> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
@@ -108,7 +112,9 @@ public class RoleRestController {
 	@PutMapping("/item")
 	public ResponseDto<RoleItem> updateRoleItem(
 			@RequestBody RoleItem item,
-			@RequestHeader(name="Accept-Language", required=false) Locale locale) {
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+			Locale locale
+	) {
 		ResponseDto<RoleItem> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
@@ -143,7 +149,9 @@ public class RoleRestController {
 	 */
 	@GetMapping("/item/group")
 	public ResponseDto<List<GroupRoleItemDto>>  getRoleItemByGroup(
-			@RequestHeader(name="Accept-Language", required=false) Locale locale) {
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+			Locale locale
+	) {
 		ResponseDto<List<GroupRoleItemDto>> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
@@ -195,7 +203,9 @@ public class RoleRestController {
 	 */
 	@GetMapping
 	public ResponseDto<List<Role>> findAllRoles(
-			@RequestHeader(name="Accept-Language", required=false) Locale locale){
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+			Locale locale
+	){
 		ResponseDto<List<Role>> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
@@ -226,7 +236,9 @@ public class RoleRestController {
 	@GetMapping("/ref/{idRef}")
 	public ResponseDto<List<Role>> findRoleByIdRef(
 			@PathVariable("idRef") Long idRef,
-			@RequestHeader(name="Accept-Language", required=false) Locale locale){
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+			Locale locale
+	){
 		ResponseDto<List<Role>> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
@@ -257,7 +269,9 @@ public class RoleRestController {
 	@GetMapping("/type/{type}")
 	public ResponseDto<List<Role>> findRoleByType(
 			@PathVariable("type") String type,
-			@RequestHeader(name="Accept-Language", required=false) Locale locale){
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+			Locale locale
+	){
 		ResponseDto<List<Role>> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
@@ -288,7 +302,9 @@ public class RoleRestController {
 	@GetMapping("/{idRole}")
 	public ResponseDto<Role> findRoleById(
 			@PathVariable("idRole") Long idRole,
-			@RequestHeader(name="Accept-Language", required=false) Locale locale){
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+			Locale locale
+	){
 		ResponseDto<Role> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
@@ -315,7 +331,9 @@ public class RoleRestController {
 	@PostMapping("/admin")
 	public ResponseDto<Role>  createRoleAdmin(
 			@RequestBody Role role,
-			@RequestHeader(name="Accept-Language", required=false) Locale locale) {
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+			Locale locale
+	) {
 		ResponseDto<Role> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
@@ -353,7 +371,9 @@ public class RoleRestController {
 	@PutMapping
 	public ResponseDto<Role> updateRole(
 			@RequestBody Role role,
-			@RequestHeader(name="Accept-Language", required=false) Locale locale) {
+//			@RequestHeader(name="Accept-Language", required=false) Locale locale
+			Locale locale
+	) {
 		ResponseDto<Role> response = new ResponseDto<>();
 		List<String> messages = new ArrayList<String>();
 		try {
