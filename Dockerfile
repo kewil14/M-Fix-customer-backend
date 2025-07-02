@@ -7,7 +7,7 @@ COPY pom.xml .
 COPY src ./src
 
 #telecharger les depandances et construire le projet
-RUN mvm clean package -DskipTests
+RUN mvn clean package -DskipTests
 
 #Etape 2: executer l'application
 FROM openjdk:17-alpine
