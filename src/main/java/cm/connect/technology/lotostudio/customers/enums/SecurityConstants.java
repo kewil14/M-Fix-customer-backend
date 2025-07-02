@@ -13,14 +13,13 @@ public class SecurityConstants {
 	
 	public static final Integer EMAIL_PORT						= 587;
 	public static final String EMAIL_PROTOCOL					= "smtp";
-	public static final String EMAIL_ADDRESS					= "cyankam@gmail.com";
+	public static final String EMAIL_ADDRESS					= "kndjeyidjialeu@gmail.com";
 	public static final String EMAIL_SERVER						= "smtp.gmail.com";
 	public static final String EMAIL_PASSWORD					= "wetofezyjygbabnx";
-	public static final String SITE_NAME						= "Gaming Studio";
-	public static final String SITE_LOCATION					= "https://loto-studio.cm";
+	public static final String SITE_NAME						= "MFix";
+	public static final String SITE_LOCATION					= "https://mfix.cm";
 	
 	public static final String BASE_NAME_MESSSAGE_BUNDLE		= "messages";
 
-	public static final String LINK_API_CSU_HOPI				= "https://gateway.elixir.cm";
-	
+
 }

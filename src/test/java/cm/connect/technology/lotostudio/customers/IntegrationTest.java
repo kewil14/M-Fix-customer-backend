@@ -11,6 +11,6 @@ import org.springframework.boot.test.context.SpringBootTest;
  */
 @Target(ElementType.TYPE)
 @Retention(RetentionPolicy.RUNTIME)
-@SpringBootTest(classes = LotoServiceCustomersApplication.class)
+@SpringBootTest(classes = MfixServiceCustomersApplication.class)
 public @interface IntegrationTest {
 }

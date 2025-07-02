@@ -1,4 +1,4 @@
-package cm.connect.technology.lotostudio.customers.web.api;
+package cm.connect.technology.lotostudio.customers.web;
 
 import cm.connect.technology.lotostudio.customers.dto.*;
 import cm.connect.technology.lotostudio.customers.entities.SaasUser;

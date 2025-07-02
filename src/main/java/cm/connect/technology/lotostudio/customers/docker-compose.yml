@@ -1,0 +1,48 @@
+version: '3.3'
+
+services:
+  mfix_backend:
+    image: mfix_backend_spring_2025:beta
+    restart: always
+#    build:
+#      context: .
+#      dockerfile: Dockerfile
+    ports:
+      - "8070:8070" # Mapper le port de l'application à la machine hôte
+    environment:
+      - SPRING_DATASOURCE_URL=jdbc:postgresql://db:5432/mfix_customers
+      - SPRING_DATASOURCE_USERNAME=postgres
+      - SPRING_DATASOURCE_PASSWORD=123@
+    depends_on:
+      - db
+    networks:
+      - mfix_network
+
+  db:
+    image: postgres:15
+    container_name: postgres_container
+    restart: always
+    ports:
+      - "5432:5432" # Mapper le port PostgreSQL
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 123@
+      POSTGRES_DB: mfix_customers
+    networks:
+      - mfix_network
+
+  #back_office & front office front end Angular
+  mfix_web_front:
+    image: mfix_web_angular_2024:beta
+    restart: always
+    container_name: mfix-web-front
+    ports:
+      - "5000:81"
+    networks:
+      - mfix_network
+      #volumes:
+      #- ./nginx.conf:/etc/nginx/conf.d/default.conf
+  # iot_users_db: {}
+  # iot_user_subscription: {}
+networks:
+  mfix_network: {}

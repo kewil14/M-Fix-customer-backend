@@ -9,7 +9,7 @@ import com.tngtech.archunit.junit.AnalyzeClasses;
 import com.tngtech.archunit.junit.ArchTest;
 import com.tngtech.archunit.lang.ArchRule;
 
-@AnalyzeClasses(packagesOf = LotoServiceCustomersApplication.class, importOptions = DoNotIncludeTests.class)
+@AnalyzeClasses(packagesOf = MfixServiceCustomersApplication.class, importOptions = DoNotIncludeTests.class)
 class TechnicalStructureTest {
 
     // prettier-ignore
@@ -26,7 +26,7 @@ class TechnicalStructureTest {
         .layer("Entities").definedBy("..entities..")
 
 
-        .ignoreDependency(belongToAnyOf(LotoServiceCustomersApplication.class), alwaysTrue())
+        .ignoreDependency(belongToAnyOf(MfixServiceCustomersApplication.class), alwaysTrue())
         .ignoreDependency(alwaysTrue(), belongToAnyOf(
             cm.connect.technology.lotostudio.customers.enums.Constants.class
         ));

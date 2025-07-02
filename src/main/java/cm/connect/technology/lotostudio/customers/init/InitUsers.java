@@ -38,7 +38,7 @@ public class InitUsers implements ApplicationRunner {
 			System.out.println("Init su users .....");
 			Address address = Address.builder()
 								.id(null)
-								.phone1("694739887")
+								.phone1("658004483")
 								.phone2("")
 								.city("Yaounde")
 								.email("kndjeyidjialeu@gmail.com")

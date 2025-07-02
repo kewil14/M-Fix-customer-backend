@@ -1,4 +1,4 @@
-package cm.connect.technology.lotostudio.customers.web.api;
+package cm.connect.technology.lotostudio.customers.web;
 
 import static cm.connect.technology.lotostudio.customers.util.FormUtilitaire.validationPassword;
 import static cm.connect.technology.lotostudio.customers.util.FormUtilitaire.hasRole;

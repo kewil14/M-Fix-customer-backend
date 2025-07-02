@@ -1,4 +1,4 @@
-package cm.connect.technology.lotostudio.customers.web.api;
+package cm.connect.technology.lotostudio.customers.web;
 
 import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;

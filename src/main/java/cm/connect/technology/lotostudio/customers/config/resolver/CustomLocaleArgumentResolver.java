@@ -23,7 +23,7 @@ public class CustomLocaleArgumentResolver implements HandlerMethodArgumentResolv
                                   org.springframework.web.bind.support.WebDataBinderFactory binderFactory){
         String acceptLanguage = webRequest.getHeader("Accept-Language");
         if(acceptLanguage != null){
-            // je prends uniquement la premiere partie apres le ;
+            //  premiere partie apres le ;
             String[] locales = acceptLanguage.split(",")[0].split(";");
             return Locale.forLanguageTag(locales[0]);
         }

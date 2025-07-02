@@ -8,10 +8,10 @@ import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 
 @SpringBootApplication
 //@EnableFeignClients(basePackages = "cm.connect.technology.lotostudio.customers.feignclients")
-public class LotoServiceCustomersApplication {
+public class MfixServiceCustomersApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(LotoServiceCustomersApplication.class, args);
+		SpringApplication.run(MfixServiceCustomersApplication.class, args);
 	}
 	
 	@Bean
