@@ -4,18 +4,12 @@ package cm.connect.technology.lotostudio.customers.feignclients;
 
 import cm.connect.technology.lotostudio.customers.dto.InstanceSaas;
 import cm.connect.technology.lotostudio.customers.dto.ResponseDto;
-import org.springframework.cloud.openfeign.FeignClient;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.Locale;
 
-//@FeignClient(
-//        //value = "loto-service-gateway",
-//        value = "gateway-api-server",
-//        url = "95.111.255.47:9092",
-//        path = "/loto-service-instance-saas"
-//)
-public interface InstanceSaasFeignService {
+
+public interface CentralFeignService {
 
     @PostMapping("api/instance-saas")
     public ResponseDto<InstanceSaas> createInstanceSaas(

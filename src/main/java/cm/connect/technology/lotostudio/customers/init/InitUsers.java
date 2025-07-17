@@ -50,8 +50,10 @@ public class InitUsers implements ApplicationRunner {
 			RoleItem roleSU = roleItemService.findByName(RoleEnum.ROLE_SUPER_USER);
 			RoleItem roleUser = roleItemService.findByName(RoleEnum.ROLE_USER);
 	        
-	        Customer customer = new Customer(null, "Loto", "Studio", "Genre", DefaultPNG.DEFAULT_PNG_PROFIL, new Date(), address);
+	        Customer customer = new Customer(null, "taleun", "nja", "Genre", DefaultPNG.DEFAULT_PNG_PROFIL, new Date(), address);
+
 			User user = new User(null, "admin", "admin@123R", RoleEnum.ROLE_TYPE_ADMIN, true, customer, null);
+
 			Administrateur administrateur = Administrateur.builder().id(null).user(user).build();
 			administrateurService.add(administrateur);
 	        
